@@ -1,0 +1,13 @@
+Expense Tracker Summary Report
+===================================
+
+1. Total income recorded: 26629.00
+2. Total expenses recorded: 14693.00
+3. Net savings: 11936.00
+4. Savings rate: 44.82%
+5. Highest spending category is 'Food & Dining' with total spending of 2941.00.
+6. Highest expense month is 2025-03 with expenses of 3272.00.
+7. Highest income month is 2025-09 with income of 5730.00.
+8. Negative savings detected in these months: 2025-03.
+9. Most expenses were made from 'acct_1' with total spending of 13048.00.
+10. For 2025-01, the top spending category was 'Other' (498.00).

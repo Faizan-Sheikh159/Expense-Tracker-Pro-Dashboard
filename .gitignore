@@ -1,0 +1,16 @@
+# Ignore dataset files
+data/*.csv
+
+# Ignore environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
